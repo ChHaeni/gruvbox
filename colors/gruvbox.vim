@@ -1413,10 +1413,13 @@ hi! link haskellChar GruvboxGreen
 " }}}
 " Json: {{{
 
-hi! link jsonKeyword GruvboxGreen
-hi! link jsonQuote GruvboxGreen
-hi! link jsonBraces GruvboxFg1
-hi! link jsonString GruvboxFg1
+" hi! link jsonKeyword GruvboxGreen
+hi! link jsonKeyword GruvboxFg1
+hi! link jsonQuote GruvboxBlue
+hi! link jsonBraces GruvboxOrange
+hi! link jsonNoise GruvboxOrange
+" hi! link jsonString GruvboxBlue
+hi! link jsonString GruvboxGreen
 
 " }}}
 " R: {{{
